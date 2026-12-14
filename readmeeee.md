@@ -15,3 +15,5 @@ Update log ke-5
 Update log ke-6
 
 Update log ke-7
+
+Update log ke-8
