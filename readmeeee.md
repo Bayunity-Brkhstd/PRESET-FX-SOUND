@@ -79,3 +79,5 @@ Update log ke-37
 Update log ke-38
 
 Update log ke-39
+
+Update log ke-40
