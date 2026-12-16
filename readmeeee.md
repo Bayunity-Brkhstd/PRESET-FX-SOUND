@@ -43,3 +43,5 @@ Update log ke-19
 Update log ke-20
 
 Update log ke-21
+
+Update log ke-22
