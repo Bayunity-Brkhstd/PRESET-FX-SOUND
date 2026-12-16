@@ -145,3 +145,5 @@ Update log ke-70
 Update log ke-71
 
 Update log ke-72
+
+Update log ke-73
