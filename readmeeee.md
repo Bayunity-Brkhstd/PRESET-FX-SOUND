@@ -211,3 +211,5 @@ Update log ke-103
 Update log ke-104
 
 Update log ke-105
+
+Update log ke-106
