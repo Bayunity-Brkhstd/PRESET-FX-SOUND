@@ -47,3 +47,5 @@ Update log ke-21
 Update log ke-22
 
 Update log ke-23
+
+Update log ke-24
