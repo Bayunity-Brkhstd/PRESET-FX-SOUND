@@ -51,3 +51,5 @@ Update log ke-23
 Update log ke-24
 
 Update log ke-25
+
+Update log ke-26
